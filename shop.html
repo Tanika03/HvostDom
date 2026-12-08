@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="Магазин товаров для домашних животных: корм, лежанки, игрушки и аксессуары для питомцев." name="description"/>
+    <title>Магазин для питомцев — Хвостатый Дом</title>
+    <link href="img/paw.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">
+                <img alt="" src="img/paw.svg"/>
+                <span>Хвостатый<span>Дом</span></span>
+            </a>
+            <nav aria-label="Основное меню" class="nav">
+                <ul class="nav__list">
+                    <li>
+                        <a class="nav__link" href="about.html">О приюте</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="care.html">Уход</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="choose.html">Выбор питомца</a>
+                    </li>
+                    <li>
+                        <a class="nav__link nav__link--active" href="shop.html">Магазин</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            <a class="btn header__btn" href="contacts.html#request">Помочь</a>
+            <button aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="overlay"></div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div class="hero__text">
+                <h1>Магазин для питомцев</h1>
+                <p class="hero__sub">Всё необходимое для заботы и комфорта</p>
+                <a class="btn" href="cart.html">Перейти в корзину</a>
+            </div>
+            <div class="hero__media">
+                <img alt="Кошка" src="img/cat.png"/>
+            </div>
+        </section>
+        <div class="filters">
+            <button class="pill" data-cat="food" type="button">Корм</button>
+            <button class="pill" data-cat="toys" type="button">Игрушки</button>
+            <button class="pill" data-cat="acc" type="button">Аксессуары</button>
+        </div>
+        <div class="cards">
+            <article class="card product" data-category="food">
+                <img alt="Сухой корм" class="product__img product__img--contain" src="img/korm.png"/>
+                <h3>Сухой корм</h3>
+                <p class="product__price">1 290 ₽</p>
+                <button class="btn" data-add="food" type="button">В корзину</button>
+            </article>
+            <article class="card product" data-category="toys">
+                <img alt="Игрушка-мячик" class="product__img" src="img/myach1.png"/>
+                <h3>Игрушка-мячик</h3>
+                <p class="product__price">390 ₽</p>
+                <button class="btn" data-add="ball" type="button">В корзину</button>
+            </article>
+            <article class="card product" data-category="acc">
+                <img alt="Лежанка" class="product__img" src="img/lezhanka1.png"/>
+                <h3>Лежанка</h3>
+                <p class="product__price">2 480 ₽</p>
+                <button class="btn" data-add="bed" type="button">В корзину</button>
+            </article>
+            <article class="card product product--m" data-category="acc">
+                <img alt="Ошейник" class="product__img" src="img/osheinik.jpg"/>
+                <h3>Ошейник</h3>
+                <p class="product__price">750 ₽</p>
+                <button class="btn" data-add="collar" type="button">В корзину</button>
+            </article>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a class="logo" href="index.html">
+                        <img alt="" src="img/paw.svg"/>
+                        <span>Хвостатый<span>Дом</span></span>
+                    </a>
+                    <div class="socials">
+                        <span aria-label="ВКонтакте">VK</span>
+                        <span aria-label="Telegram">TG</span>
+                        <span aria-label="YouTube">YT</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li>
+                            <a href="about.html">О приюте</a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">Каталог</a>
+                        </li>
+                        <li>
+                            <a href="care.html">Уход</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li>
+                            <a href="contacts.html#request">Стать волонтёром</a>
+                        </li>
+                        <li>
+                            <a href="contacts.html#request">Поддержать приют</a>
+                        </li>
+                        <li>
+                            <a href="shop.html">Магазин</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@hvost-dom.ru">info@hvost-dom.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copy">© 2026 Хвостатый Дом. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
