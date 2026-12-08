@@ -106,10 +106,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* === 4. Магазин и корзина === */
   const P = { 
-    food: ['Сухой корм', 1290, 'img/korm.png'], 
-    ball: ['Игрушка-мячик', 390, 'img/myach2.png'], 
-    bed: ['Лежанка', 2480, 'img/lezhanka2.png'], 
-    collar: ['Ошейник', 750, 'img/osheinik.jpg'] 
+    food: ['Сухой корм', 1290, 'img/korm.webp'], 
+    ball: ['Игрушка-мячик', 390, 'img/myach2.webp'], 
+    bed: ['Лежанка', 2480, 'img/lezhanka2.webp'], 
+    collar: ['Ошейник', 750, 'img/osheinik.webp'] 
   };
   const load = () => {
     try {
