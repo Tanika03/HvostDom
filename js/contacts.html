@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="Контакты приюта «Хвостатый Дом»: телефон, электронная почта, адрес в Уфе и форма обратной связи." name="description"/>
+    <title>Контакты — Хвостатый Дом</title>
+    <link href="img/paw.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">
+                <img alt="" src="img/paw.svg"/>
+                <span>Хвостатый<span>Дом</span></span>
+            </a>
+            <nav aria-label="Основное меню" class="nav">
+                <ul class="nav__list">
+                    <li>
+                        <a class="nav__link" href="about.html">О приюте</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="care.html">Уход</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="choose.html">Выбор питомца</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="shop.html">Магазин</a>
+                    </li>
+                    <li>
+                        <a class="nav__link nav__link--active" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            <a class="btn header__btn" href="contacts.html#request">Помочь</a>
+            <button aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="overlay"></div>
+    </header>
+    <main class="container">
+        <section class="section">
+            <h1>Контакты</h1>
+            <p class="hero__sub">Будем рады ответить на ваши вопросы и помочь.</p>
+        </section>
+        <ul class="contacts">
+            <li class="card feature">
+                <span class="icon">
+                    <img alt="" src="img/heart.svg"/>
+                </span>
+                <div>
+                    <h3>
+                        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                    </h3>
+                    <p>Ежедневно с 10:00 до 18:00</p>
+                </div>
+            </li>
+            <li class="card feature">
+                <span class="icon">
+                    <img alt="" src="img/paw.svg"/>
+                </span>
+                <div>
+                    <h3>
+                        <a href="mailto:info@hvost-dom.ru">info@hvost-dom.ru</a>
+                    </h3>
+                    <p>Отвечаем в течение дня</p>
+                </div>
+            </li>
+            <li class="card feature">
+                <span class="icon">
+                    <img alt="" src="img/paw.svg"/>
+                </span>
+                <div>
+                    <h3>г. Уфа, ул. Комсомольская, 12</h3>
+                    <p>Главный приют и филиалы на карте</p>
+                </div>
+            </li>
+        </ul>
+        <div class="map" id="map">
+            <iframe allowfullscreen="true" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+            src="https://yandex.ru/map-widget/v1/?text=%D0%A3%D1%84%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%2012&z=16&lang=ru_RU" 
+            title="Яндекс Карты: Уфа, улица Комсомольская, 12"></iframe>
+        </div>
+        <section class="section request" id="request">
+            <div class="request__text">
+                <h2>Оставьте заявку</h2>
+                <p>Мы перезвоним и ответим на ваши вопросы: о животных, сотрудничестве и спонсорстве.</p>
+                <div class="request__paws">
+                    <img alt="" src="img/paw-light.svg"/>
+                    <img alt="" src="img/paw-light.svg"/>
+                </div>
+            </div>
+            <div class="request__form card form">
+                <form action="#" class="js-form">
+                    <div class="form__cols">
+                        <div>
+                            <div class="field">
+                                <label class="label" for="fio">ФИО</label>
+                                <input autocomplete="name" class="input" id="fio" maxlength="80" minlength="2" name="fio" 
+                                placeholder="Фамилия, имя, отчество" required="" type="text"/>
+                            </div>
+                            <div class="field">
+                                <label class="label" for="phone">Телефон</label>
+                                <input autocomplete="tel" class="input" id="phone" inputmode="tel" name="phone" 
+                                placeholder="+7 (___) ___-__-__" required="" type="tel"/>
+                            </div>
+                        </div>
+                        <div>
+                            <fieldset class="field">
+                                <legend class="label">Причина заявки</legend>
+                                <div class="options">
+                                    <label class="chip">
+                                        <input checked="" name="reason" type="radio" value="Вопросы по животным"/>
+                                        <span>Вопросы по животным</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input name="reason" type="radio" value="Уже клиент"/>
+                                        <span>Уже клиент</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input name="reason" type="radio" value="Спонсорство"/>
+                                        <span>Спонсорство</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input name="reason" type="radio" value="Другие причины"/>
+                                        <span>Другие причины</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </div>
+                    <label class="opt agree">
+                        <input name="agree" required="" type="checkbox"/>
+                        Согласен на обработку персональных данных
+                    </label>
+                    <button class="btn btn--lg" type="submit">Отправить заявку →</button>
+                    <p class="form__status" hidden=""></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a class="logo" href="index.html">
+                        <img alt="" src="img/paw.svg"/>
+                        <span>Хвостатый<span>Дом</span></span>
+                    </a>
+                    <div class="socials">
+                        <span aria-label="ВКонтакте">VK</span>
+                        <span aria-label="Telegram">TG</span>
+                        <span aria-label="YouTube">YT</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li>
+                            <a href="about.html">О приюте</a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">Каталог</a>
+                        </li>
+                        <li>
+                            <a href="care.html">Уход</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li>
+                            <a href="contacts.html#request">Стать волонтёром</a>
+                        </li>
+                        <li>
+                            <a href="contacts.html#request">Поддержать приют</a>
+                        </li>
+                        <li>
+                            <a href="shop.html">Магазин</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@hvost-dom.ru">info@hvost-dom.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copy">© 2026 Хвостатый Дом. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
