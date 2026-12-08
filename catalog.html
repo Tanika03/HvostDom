@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="Посмотрите анкеты собак и кошек приюта «Хвостатый Дом»: фотографии, возраст, характер и информация о каждом питомце." name="description"/>
+    <title>Каталог животных — Хвостатый Дом</title>
+    <link href="img/paw.svg" rel="icon" type="image/svg"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">
+                <img alt="lapa" src="img/paw.svg"/>
+                <span>Хвостатый<span>Дом</span></span>
+            </a>
+            <nav aria-label="Основное меню" class="nav">
+                <ul class="nav__list">
+                    <li>
+                        <a class="nav__link" href="about.html">О приюте</a>
+                    </li>
+                    <li>
+                        <a class="nav__link nav__link--active" href="catalog.html">Каталог</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="care.html">Уход</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="choose.html">Выбор питомца</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="shop.html">Магазин</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            <a class="btn header__btn" href="contacts.html#request">Помочь</a>
+            <button aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="overlay"></div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div class="hero__text">
+                <h1>Они ждут тебя</h1>
+                <p class="hero__sub">Подари дом тем, кто больше всего в нём нуждается.</p>
+            </div>
+            <div class="hero__media">
+                <img alt="Кошка" src="img/cat.png"/>
+            </div>
+        </section>
+        <form action="#" class="filters" id="filters">
+            <input aria-label="Поиск по имени" class="pill" name="search" placeholder="Поиск по имени..." type="search"/>
+            <select aria-label="Вид животного" class="pill" name="type">
+                <option value="">Все животные</option>
+                <option value="cat">Кошки</option>
+                <option value="dog">Собаки</option>
+            </select>
+            <select aria-label="Возраст" class="pill" name="age">
+                <option value="">Возраст</option>
+                <option value="lt2">до 2 лет</option>
+                <option value="mid">2–3 года</option>
+                <option value="gt3">старше 3 лет</option>
+            </select>
+            <select aria-label="Характер" class="pill" name="trait">
+                <option value="">Характер</option>
+                <option value="calm">Спокойный</option>
+                <option value="active">Активный</option>
+                <option value="kind">Добрый</option>
+                <option value="smart">Умный</option>
+                <option value="gentle">Нежный</option>
+                <option value="curious">Любознательный</option>
+            </select>
+            <button class="btn" type="submit">Найти</button>
+        </form>
+        <div class="cards" id="pets">
+            <article class="card pet" data-age="2" data-trait="kind active" data-type="dog">
+                <img alt="Бим" class="pet__img" src="img/bim1.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Бим</h3>
+                    <p class="pet__age">2 года</p>
+                    <p class="pet__trait">Добрый, активный</p>
+                    <a class="btn btn--outline btn--sm" href="animal-bim.html">Подробнее</a>
+                </div>
+            </article>
+            <article class="card pet" data-age="1" data-trait="calm" data-type="cat">
+                <img alt="Мурка" class="pet__img" src="img/murka.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Мурка</h3>
+                    <p class="pet__age">1 год</p>
+                    <p class="pet__trait">Спокойная</p>
+                    <a class="btn btn--outline btn--sm" href="animal-murka.html">Подробнее</a>
+                </div>
+            </article>
+            <article class="card pet" data-age="3" data-trait="smart active" data-type="dog">
+                <img alt="Рекс" class="pet__img" src="img/rex.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Рекс</h3>
+                    <p class="pet__age">3 года</p>
+                    <p class="pet__trait">Умный</p>
+                    <a class="btn btn--outline btn--sm" href="animal-rex.html">Подробнее</a>
+                </div>
+            </article>
+            <article class="card pet" data-age="1.5" data-trait="curious" data-type="cat">
+                <img alt="Пушок" class="pet__img" src="img/pushok.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Пушок</h3>
+                    <p class="pet__age">1,5 года</p>
+                    <p class="pet__trait">Любознательный</p>
+                    <a class="btn btn--outline btn--sm" href="animal-pushok.html">Подробнее</a>
+                </div>
+            </article>
+            <article class="card pet" data-age="4" data-trait="calm" data-type="dog">
+                <img alt="Лада" class="pet__img" src="img/lada.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Лада</h3>
+                    <p class="pet__age">4 года</p>
+                    <p class="pet__trait">Спокойная</p>
+                    <a class="btn btn--outline btn--sm" href="animal-lada.html">Подробнее</a>
+                </div>
+            </article>
+            <article class="card pet" data-age="2" data-trait="gentle" data-type="cat">
+                <img alt="Луна" class="pet__img" src="img/luna.jpg"/>
+                <div class="pet__body">
+                    <h3 class="pet__name">Луна</h3>
+                    <p class="pet__age">2 года</p>
+                    <p class="pet__trait">Нежная</p>
+                    <a class="btn btn--outline btn--sm" href="animal-luna.html">Подробнее</a>
+                </div>
+            </article>
+        </div>
+        <p class="empty" hidden="" id="empty">
+            Никого не нашли. Попробуйте изменить условия поиска.
+        </p>
+        <section class="section cta">
+            <div>
+                <h2>Не нашли своего друга?</h2>
+                <p>Напишите нам — мы поможем подобрать питомца.</p>
+            </div>
+            <a class="btn" href="choose.html">Связаться с нами →</a>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a class="logo" href="index.html">
+                        <img alt="lapa" src="img/paw.svg"/>
+                        <span>Хвостатый<span>Дом</span></span>
+                    </a>
+                    <div class="socials">
+                        <span aria-label="ВКонтакте">VK</span>
+                        <span aria-label="Telegram">TG</span>
+                        <span aria-label="YouTube">YT</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li>
+                            <a href="about.html">О приюте</a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">Каталог</a>
+                        </li>
+                        <li>
+                            <a href="care.html">Уход</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li>
+                            <a href="contacts.html#request">Стать волонтёром</a>
+                        </li>
+                        <li>
+                            <a href="contacts.html#request">Поддержать приют</a>
+                        </li>
+                        <li>
+                            <a href="shop.html">Магазин</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@hvost-dom.ru">info@hvost-dom.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copy">© 2026 Хвостатый Дом. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

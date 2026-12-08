@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="Заполните анкету подбора питомца, расскажите о своих условиях и предпочтениях, чтобы найти подходящего друга." name="description"/>
+    <title>Выбор питомца — Хвостатый Дом</title>
+    <link href="img/paw.svg" rel="icon" type="image/svg+xml"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">
+                <img alt="" src="img/paw.svg"/>
+                <span>Хвостатый<span>Дом</span></span>
+            </a>
+            <nav aria-label="Основное меню" class="nav">
+                <ul class="nav__list">
+                    <li>
+                        <a class="nav__link" href="about.html">О приюте</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="care.html">Уход</a>
+                    </li>
+                    <li>
+                        <a class="nav__link nav__link--active" href="choose.html">Выбор питомца</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="shop.html">Магазин</a>
+                    </li>
+                    <li>
+                        <a class="nav__link" href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+            <a class="btn header__btn" href="contacts.html#request">Помочь</a>
+            <button aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="overlay"></div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div class="hero__text">
+                <h1>Выбор питомца</h1>
+                <p class="hero__sub">Расскажите о себе, и мы поможем найти друга. Оставьте заявку, мы вам перезвоним.</p>
+                <a class="btn" href="#request">Оставить заявку →</a>
+            </div>
+            <div class="hero__media">
+                <img alt="Собака" src="img/dog.png"/>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Кому какой питомец подходит</h2>
+            <dl class="card guide">
+                <div class="guide__row">
+                    <dt>Активным и спортивным</dt>
+                    <dd>Бордер-колли, лабрадор. Любят бег, игры и долгие прогулки.</dd>
+                </div>
+                <div class="guide__row">
+                    <dt>Спокойным и домашним</dt>
+                    <dd>Мопс, шпиц. Комфортно в квартире и не требуют больших нагрузок.</dd>
+                </div>
+                <div class="guide__row">
+                    <dt>Семьям с детьми</dt>
+                    <dd>Лабрадор, золотистый ретривер. Добрые, терпеливые и дружелюбные.</dd>
+                </div>
+                <div class="guide__row">
+                    <dt>Аллергикам</dt>
+                    <dd>Пудель, бишон-фризе. Почти не линяют, но реакцию лучше проверить заранее.</dd>
+                </div>
+                <div class="guide__row">
+                    <dt>Мало свободного времени</dt>
+                    <dd>Взрослая кошка. Самостоятельная и не требует долгих прогулок.</dd>
+                </div>
+                <p class="guide__note">У нас много дворняг, и каждая по-своему замечательная. Подберём питомца по характеру.</p>
+            </dl>
+        </section>
+        <section class="section" id="request">
+            <h2>Оставить заявку</h2>
+            <div class="card form">
+                <form action="#" class="js-form">
+                    <div class="form__cols">
+                        <div>
+                            <div class="field">
+                                <label class="label" for="name">Ваше имя</label>
+                                <input autocomplete="name" class="input" id="name" maxlength="60" minlength="2" name="name" 
+                                placeholder="Как к вам обращаться" required="" type="text"/>
+                            </div>
+                            <div class="field">
+                                <label class="label" for="phone">Телефон</label>
+                                <input class="input" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/>
+                            </div>
+                            <div class="field">
+                                <label class="label" for="time">Удобное время для звонка</label>
+                                <select class="input" id="time" name="time" required="">
+                                    <option value="">Утром, днём или вечером</option>
+                                    <option>Утром</option>
+                                    <option>Днём</option>
+                                    <option>Вечером</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label class="label" for="pet">Кто вам приглянулся</label>
+                                <select class="input" id="pet" name="pet" required="">
+                                    <option value="">Выберите питомца из каталога</option>
+                                    <option>Бим</option>
+                                    <option>Мурка</option>
+                                    <option>Рекс</option>
+                                    <option>Пушок</option>
+                                    <option>Лада</option>
+                                    <option>Луна</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <fieldset class="field">
+                                <legend class="label">Были ли у вас питомцы раньше?</legend>
+                                <div class="options">
+                                    <label class="opt">
+                                        <input checked="" name="had" type="radio" value="Да"/>
+                                        Да
+                                    </label>
+                                    <label class="opt">
+                                        <input name="had" type="radio" value="Нет"/>
+                                        Нет
+                                    </label>
+                                </div>
+                            </fieldset>
+                            <fieldset class="field">
+                                <legend class="label">Где вы живёте?</legend>
+                                <div class="options">
+                                    <label class="chip">
+                                        <input checked="" name="home" type="radio" value="Квартира"/>
+                                        <span>Квартира</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input name="home" type="radio" value="Частный дом"/>
+                                        <span>Частный дом</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                            <fieldset class="field">
+                                <legend class="label">Образ жизни</legend>
+                                <div class="options">
+                                    <label class="chip">
+                                        <input name="life" type="radio" value="Активный"/>
+                                        <span>Активный</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input checked="" name="life" type="radio" value="Спокойный"/>
+                                        <span>Спокойный</span>
+                                    </label>
+                                    <label class="chip">
+                                        <input name="life" type="radio" value="Разный"/>
+                                        <span>Разный</span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                            <fieldset class="field">
+                                <legend class="label">Что нужно учесть</legend>
+                                <div class="options">
+                                    <label class="opt">
+                                        <input name="extra" type="checkbox" value="Есть дети"/>
+                                        Есть дети
+                                    </label>
+                                    <label class="opt">
+                                        <input name="extra" type="checkbox" value="Есть аллергия"/>
+                                        Есть аллергия
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label class="label" for="about">Расскажите о себе</label>
+                        <textarea class="input" id="about" maxlength="500" name="about" placeholder="График, опыт с питомцами, пожелания"></textarea>
+                    </div>
+                    <label class="opt agree">
+                        <input name="agree" required="" type="checkbox"/>
+                        Согласен на обработку персональных данных
+                    </label>
+                    <button class="btn btn--lg" type="submit">Отправить заявку →</button>
+                    <p class="form__note">Мы перезвоним вам в ближайшее время и ответим на все вопросы.</p>
+                    <p class="form__status" hidden=""></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a class="logo" href="index.html">
+                        <img alt="" src="img/paw.svg"/>
+                        <span>Хвостатый<span>Дом</span></span>
+                    </a>
+                    <div class="socials">
+                        <span aria-label="ВКонтакте">VK</span>
+                        <span aria-label="Telegram">TG</span>
+                        <span aria-label="YouTube">YT</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li>
+                            <a href="about.html">О приюте</a>
+                        </li>
+                        <li>
+                            <a href="catalog.html">Каталог</a>
+                        </li>
+                        <li>
+                            <a href="care.html">Уход</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li>
+                            <a href="contacts.html#request">Стать волонтёром</a>
+                        </li>
+                        <li>
+                            <a href="contacts.html#request">Поддержать приют</a>
+                        </li>
+                        <li>
+                            <a href="shop.html">Магазин</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>
+                            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@hvost-dom.ru">info@hvost-dom.ru</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copy">© 2026 Хвостатый Дом. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
